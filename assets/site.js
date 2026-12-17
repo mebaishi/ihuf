@@ -67,13 +67,13 @@
   /* ---------- الشريط العلوي والتذييل ---------- */
   var page = D.body.getAttribute('data-page') || 'home';
   var links = EN
-    ? [['index.html', 'Home', 'home'], ['fund.html', 'The Fund', 'fund'], ['feasibility.html', 'Feasibility', 'feas'], ['permit.html', 'No Permit', 'permit'], ['campaign.html', 'No Campaign', 'campaign'], ['shuttle.html', 'Shuttle', 'shuttle'], ['apps.html', 'Apps', 'apps'], ['author.html', 'Author', 'author']]
-    : [['index.html', 'الرئيسية', 'home'], ['fund.html', 'الصندوق', 'fund'], ['feasibility.html', 'الجدوى الاقتصادية', 'feas'], ['permit.html', 'الحاج بلا تصريح', 'permit'], ['campaign.html', 'الحاج بدون حملة', 'campaign'], ['shuttle.html', 'النقل الترددي', 'shuttle'], ['apps.html', 'التطبيقات', 'apps'], ['author.html', 'الكاتب', 'author']];
+    ? [['index.html', 'Home', 'home'], ['fund.html', 'The Fund', 'fund'], ['feasibility.html', 'Feasibility', 'feas'], ['permit.html', 'No Permit', 'permit'], ['campaign.html', 'No Campaign', 'campaign'], ['shuttle.html', 'Shuttle', 'shuttle'], ['apps.html', 'Apps', 'apps']]
+    : [['index.html', 'الرئيسية', 'home'], ['fund.html', 'الصندوق', 'fund'], ['feasibility.html', 'الجدوى الاقتصادية', 'feas'], ['permit.html', 'الحاج بلا تصريح', 'permit'], ['campaign.html', 'الحاج بدون حملة', 'campaign'], ['shuttle.html', 'النقل الترددي', 'shuttle'], ['apps.html', 'التطبيقات', 'apps']];
   var T = EN
-    ? { brand: 'International Hajj and Umrah Fund', slogan: 'From the World to Makkah', menu: 'Menu', search: 'Search', lang: 'عربي', langTitle: 'النسخة العربية',
-        ph: 'Type a word to search the site', close: 'Close', wait: 'Preparing search…', none: 'No results for', count: 'results', hint: 'Type at least two letters.', fail: 'Search could not load the pages. Please try again.' }
-    : { brand: 'الصندوق الدولي للحج والعمرة', slogan: 'من العالم إلى مكة', menu: 'القائمة', search: 'بحث', lang: 'English', langTitle: 'English version',
-        ph: 'اكتب كلمة للبحث في الموقع', close: 'إغلاق', wait: 'جارٍ تجهيز البحث…', none: 'لا توجد نتائج عن', count: 'نتيجة', hint: 'اكتب حرفين على الأقل.', fail: 'تعذّر تحميل صفحات الموقع للبحث. حاول مرة أخرى.' };
+    ? { brand: '<i class="bl">International Hajj</i> <i class="bl">and Umrah Fund</i>', slogan: 'From the World to Makkah', menu: 'Menu', search: 'Search', lang: 'عربي', langTitle: 'النسخة العربية',
+        ph: 'Search the site', close: 'Close', wait: 'Preparing search…', none: 'No results for', count: 'results', hint: 'Type at least two letters.', fail: 'Search could not load the pages. Please try again.' }
+    : { brand: '<i class="bl">الصندوق الدولي</i> <i class="bl">للحج والعمرة</i>', slogan: 'من العالم إلى مكة', menu: 'القائمة', search: 'بحث', lang: 'English', langTitle: 'English version',
+        ph: 'ابحث في الموقع', close: 'إغلاق', wait: 'جارٍ تجهيز البحث…', none: 'لا توجد نتائج عن', count: 'نتيجة', hint: 'اكتب حرفين على الأقل.', fail: 'تعذّر تحميل صفحات الموقع للبحث. حاول مرة أخرى.' };
   var file = location.pathname.split('/').pop() || 'index.html';
   var other = EN ? '../' + file : 'en/' + file;
   var nav = D.createElement('header'); nav.className = 'nav';
@@ -90,17 +90,17 @@
   var ft = D.createElement('footer');
   ft.innerHTML = EN
     ? '<div class="wrap"><div><div class="ar">From the World to Makkah</div><p style="margin-top:10px;max-width:44ch">The International Hajj and Umrah Fund initiative: one institution, multiple portfolios, and one purpose: serving the Guests of the Most Merciful and increasing capacity.</p></div>' +
-      '<div><h4>The Fund</h4><a href="index.html">Home</a><a href="fund.html">Model and Governance</a><a href="feasibility.html">Economic Feasibility</a><a href="author.html">About the Author</a></div>' +
+      '<div><h4>The Fund</h4><a href="index.html">Home</a><a href="fund.html">Model and Governance</a><a href="feasibility.html">Economic Feasibility</a><a href="capital.html">Spiritually Rewarded Capital</a><a href="author.html">About the Author</a></div>' +
       '<div><h4>Operational Themes</h4><a href="permit.html">The Pilgrim Without a Permit</a><a href="campaign.html">The Pilgrim Without a Campaign</a><a href="shuttle.html">Shuttle Transport</a><a href="apps.html">Smartphone Apps</a></div>' +
       '<div class="cp"><span>Preliminary version for review. Content is still being completed. The Arabic version is the reference text.</span></div></div>'
     : '<div class="wrap"><div><div class="ar">من العالم إلى مكة</div><p style="margin-top:10px;max-width:44ch">مبادرة الصندوق الدولي للحج والعمرة: مؤسسة واحدة، محافظ متعددة، وغاية واحدة هي خدمة ضيوف الرحمن وزيادة الطاقة الاستيعابية.</p></div>' +
-      '<div><h4>الصندوق</h4><a href="index.html">الرئيسية</a><a href="fund.html">النموذج والحوكمة</a><a href="feasibility.html">الجدوى الاقتصادية</a><a href="author.html">عن الكاتب</a></div>' +
+      '<div><h4>الصندوق</h4><a href="index.html">الرئيسية</a><a href="fund.html">النموذج والحوكمة</a><a href="feasibility.html">الجدوى الاقتصادية</a><a href="capital.html">رأس المال المأجور</a><a href="author.html">عن الكاتب</a></div>' +
       '<div><h4>المحاور التشغيلية</h4><a href="permit.html">الحاج بلا تصريح</a><a href="campaign.html">الحاج بدون حملة</a><a href="shuttle.html">النقل الترددي</a><a href="apps.html">تطبيقات الهواتف الذكية</a></div>' +
       '<div class="cp"><span>نسخة أولية للمراجعة — المحتوى قيد الاستكمال</span></div></div>';
   D.body.append(ft);
 
   /* ---------- البحث داخل الموقع ---------- */
-  var PAGES = ['index.html', 'fund.html', 'feasibility.html', 'permit.html', 'campaign.html', 'shuttle.html', 'apps.html', 'author.html', 'init-1996.html', 'init-2008.html', 'init-2011.html', 'init-2016.html'];
+  var PAGES = ['index.html', 'fund.html', 'feasibility.html', 'permit.html', 'campaign.html', 'shuttle.html', 'apps.html', 'capital.html', 'author.html', 'init-1996.html', 'init-2008.html', 'init-2011.html', 'init-2016.html'];
   /* توحيد الحروف: حذف التشكيل والتطويل وتوحيد صور الألف والياء والتاء المربوطة */
   function norm(str) {
     var o = '', map = [];
